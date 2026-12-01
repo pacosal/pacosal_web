@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Wild Wings VR es un simulador de caza de aves en realidad virtual. Juega en tres hábitats y completa 60 desafíos.">
+  <title>Wild Wings VR</title>
+  <link rel="icon" href="recursos/icono.png">
+  <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+  <header class="top wrap">
+    <a class="brand" href="./"><img src="recursos/icono.png" alt="" width="34" height="34"> Wild Wings VR</a>
+    <nav aria-label="Principal"><a href="#habitats">Hábitats</a><a href="#modos">Modos</a><a href="privacidad/">Privacidad</a></nav>
+  </header>
+  <main>
+    <section class="intro" aria-labelledby="titulo">
+      <picture>
+        <source media="(max-width: 600px)" srcset="recursos/portada-movil.webp">
+        <img src="recursos/portada.webp" alt="" width="1800" height="540" fetchpriority="high">
+      </picture>
+      <div class="wrap intro-copy">
+        <h1 class="sr-only" id="titulo">Wild Wings VR</h1>
+        <p>Un simulador de caza de aves en realidad virtual. Sigue el vuelo de nueve especies desde un puesto fijo y mira a tu alrededor en 360°.</p>
+        <a class="button" href="#habitats">Explorar los hábitats</a>
+      </div>
+    </section>
+    <section class="wrap section" id="habitats">
+      <h2>Tres hábitats</h2>
+      <div class="cards">
+        <article>
+          <img src="recursos/01-Humedal.webp" alt="Vista sobre el agua y los juncos durante una partida" width="760" height="428" loading="lazy">
+          <h3>Humedal</h3><p>Bandadas sobre el agua y entre los juncos. Aquí encontrarás al ánade real y la cerceta común.</p>
+        </article>
+        <article>
+          <img src="recursos/02-Campina-Precision.webp" alt="Vista en primera persona de los cultivos de la campiña" width="760" height="428" loading="lazy">
+          <h3>Campiña</h3><p>Campos abiertos y lomas suaves por donde cruzan torcaces, faisanes y codornices.</p>
+        </article>
+        <article>
+          <img src="recursos/03-Dehesa-Entrenamiento.webp" alt="Dos aves en vuelo sobre una dehesa de encinas" width="760" height="428" loading="lazy">
+          <h3>Dehesa</h3><p>Un paisaje de encinas donde verás torcaces, perdices y zorzales.</p>
+        </article>
+      </div>
+    </section>
+    <section class="wrap section modes" id="modos">
+      <h2>Cuatro formas de jugar</h2>
+      <dl>
+        <div><dt>Desafíos</dt><dd>Supera 60 retos en los tres hábitats y consigue hasta 180 estrellas.</dd></div>
+        <div><dt>Contrarreloj</dt><dd>Suma puntos antes de que se agote el tiempo.</dd></div>
+        <div><dt>Precisión</dt><dd>Mejora tu marca con un número limitado de intentos.</dd></div>
+        <div><dt>Entrenamiento libre</dt><dd>Elige escenario, dificultad, hora y niebla y practica a tu ritmo.</dd></div>
+      </dl>
+      <p>En <strong>Ver aves</strong> puedes observar de cerca las nueve especies en vuelo y en reposo.</p>
+    </section>
+  </main>
+  <footer class="wrap foot"><span>Wild Wings VR · Paco Salazar</span><a href="privacidad/">Política de privacidad</a></footer>
+</body>
+</html>
