@@ -13,7 +13,7 @@ a { color: inherit; text-underline-offset: .21em; }
 a:hover { color: var(--accent); }
 a:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
 h1, h2 { font-family: Georgia, serif; line-height: 1.14; }
-h1 { font-size: clamp(2rem, 7vw, 4.2rem); margin: 0; overflow-wrap: anywhere; }
+h1 { font-size: clamp(1.65rem, 7vw, 4.2rem); margin: 0; hyphens: auto; overflow-wrap: anywhere; }
 .wrap { width: min(1120px, calc(100% - 2.5rem)); margin-inline: auto; }
 .top, .foot { display: flex; justify-content: space-between; align-items: center; gap: .75rem 1.25rem; flex-wrap: wrap; }
 .top { padding-block: 1rem; }
