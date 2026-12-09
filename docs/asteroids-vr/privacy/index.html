@@ -4,17 +4,17 @@
 <body><main class="article">
 <p><a href="../">Asteroids VR</a> · <a href="../soporte/">Support</a> · <a href="../privacidad/" hreflang="es" lang="es">Español</a></p>
 <h1>Asteroids VR privacy policy</h1>
-<p class="muted">App version 1.0.0 · 9 December 2026</p>
+<p class="muted">Version 1.0.1 · Android version code 49 · 9 December 2026</p>
 <p>This policy explains what information Asteroids VR on Meta Quest uses and how you can control it. Paco Salazar is the developer responsible for the game.</p>
 <h2>Game data on the headset</h2>
 <p>The app stores the pilot names and avatars you choose, preferences, saved games, progress, achievements, results and statistics in private storage on your headset. Saved games may include remaining hyperspace charges and the virtual position of your ship. The app uses this data to restore your preferences and progress. Your data stays on the headset until you clear app data. The app disables Android backup.</p>
 <h2>Tracking, controllers and permissions</h2>
 <p>OpenXR provides head and controller position and orientation, as well as button actions, for cockpit controls, aiming, firing, jumping and menus. The game uses these inputs during play and sends vibration commands to the runtime. Raw tracking data and button presses are neither saved nor sent to the developer.</p>
-<p>The audited version declares permissions to communicate with OpenXR and an eye-tracking permission. The game does not enable eye tracking, request runtime authorization to use it, or read or store gaze data. The APK has no Internet, camera or microphone permissions.</p>
+<p>The APK manifest declares only <code>org.khronos.openxr.permission.OPENXR</code> and <code>org.khronos.openxr.permission.OPENXR_SYSTEM</code>. These permissions let the loader find and communicate with the headset’s OpenXR runtime. The APK does not request eye-tracking, Internet, camera or microphone permissions. The game does not access gaze data.</p>
 <h2>Network, third parties and purchases</h2>
 <p>Asteroids VR works offline. The game does not send profiles, saved games, tracking or statistics to the developer. It has no separate accounts, ads, analytics, telemetry or in-app purchases. Credits are part of local game progression.</p>
 <p>Horizon OS and the store handle headset services, accounts and distribution under <a href="https://www.meta.com/legal/privacy-policy/">Meta’s privacy policy</a>. The website is hosted on GitHub Pages. GitHub logs visitor IP addresses for security as described in its <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement">privacy statement</a>. This site uses no first-party cookies, forms or analytics.</p>
 <h2>Deleting data and exercising your rights</h2>
-<p>Deleting a pilot in the game removes that pilot from the list. Version 1.0.0 may leave the pilot’s files on the headset. To delete all profiles and saves, clear Asteroids VR’s app storage in the headset system settings. This deletes the progress of every pilot for this app on the headset.</p>
+<p>Deleting a pilot in the game removes that pilot from the list. The app may leave that pilot’s local files on the headset. To delete all profiles and saves, clear Asteroids VR’s app storage in the headset system settings. This deletes the progress of every pilot for this app on the headset.</p>
 <p>To request access, correction or deletion of information you voluntarily shared with the publisher, use the private developer contact on the official Asteroids VR Meta Horizon Store listing when it is available. The <a href="../soporte/">public support channel</a> is for technical issues without personal data. In Spain you can contact the <a href="https://www.aepd.es/">Spanish Data Protection Agency</a>.</p>
 </main></body></html>
